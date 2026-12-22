@@ -4,20 +4,17 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
-    "build": "echo 'No build step required for Node.js backend'"
+    "start": "node initiate && node index.js",
+    "dev": "node initiate && nodemon index.js",
+    "build": "node initiate && echo 'No build step required for Node.js backend'"
   },
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.19.2",
     "node-fetch": "^3.3.2"
-  },  
+  },
   "devDependencies": {
     "nodemon": "^3.1.9"
   }
 }
-
-
-
